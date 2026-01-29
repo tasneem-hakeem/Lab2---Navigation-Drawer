@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lab2</string>
+    <string name="language">Language:</string>
+    <string name="java">Java</string>
+    <string name="c">C++</string>
+    <string name="c_">C#</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="submit">Submit</string>
+    <string name="register">Register</string>
+    <string name="about">About</string>
+    <string name="home">Home</string>
+    <string name="about_fragment">About Fragment</string>
+    <string name="home_fragment">Home Fragment</string>
+</resources>
