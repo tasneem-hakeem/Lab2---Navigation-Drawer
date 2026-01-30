@@ -61,7 +61,8 @@ public class RegisterFragment extends Fragment {
 
                 User user = new User(username, password, gender, languages);
 
-                RegisterFragmentDirections.ActionRegisterFragment2ToDetailsFragment2 action = RegisterFragmentDirections.actionRegisterFragment2ToDetailsFragment2(user);
+                RegisterFragmentDirections.ActionRegisterToDetailsFragment2 action =
+                        RegisterFragmentDirections.actionRegisterToDetailsFragment2(user);
 
                 Navigation.findNavController(view).navigate(action);
             }
